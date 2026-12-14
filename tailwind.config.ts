@@ -39,8 +39,8 @@ const config: Config = {
         "8xl": "90rem",
       },
       boxShadow: {
-        glow: "0 0 0 1px var(--border), 0 8px 40px -8px rgba(110, 91, 255, 0.35)",
-        "glow-lime": "0 0 0 1px rgba(214, 255, 78, 0.3), 0 8px 30px -6px rgba(214, 255, 78, 0.25)",
+        glow: "0 0 0 1px var(--border), 0 8px 40px -8px rgba(59, 130, 246, 0.45)",
+        "glow-lime": "0 0 0 1px rgba(59, 130, 246, 0.3), 0 8px 30px -6px rgba(59, 130, 246, 0.3)",
       },
       backgroundImage: {
         "grid-pattern":

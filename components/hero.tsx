@@ -52,7 +52,7 @@ export function Hero() {
                 it, with light spilling around the glyph edges. */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[340px] w-[min(720px,92vw)] -translate-x-1/2 -translate-y-1/2 animate-backlight rounded-full bg-[radial-gradient(closest-side,rgba(238,236,246,0.20),rgba(238,236,246,0.07)_45%,transparent_78%)] blur-[2px] [mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)] [will-change:opacity,transform]"
+              className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[340px] w-[min(720px,92vw)] -translate-x-1/2 -translate-y-1/2 animate-backlight rounded-full bg-[radial-gradient(closest-side,rgba(34,211,238,0.32),rgba(34,211,238,0.10)_45%,transparent_78%)] blur-[2px] [mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)] [will-change:opacity,transform]"
             />
 
             <motion.h1
@@ -65,7 +65,7 @@ export function Hero() {
               <br />
               {/* drop-shadow, NOT text-shadow: text-shadow paints over a
                   bg-clip-text gradient and smears the glyphs. */}
-              <span className="bg-gradient-to-r from-accent-light to-accent bg-clip-text text-transparent [filter:drop-shadow(0_0_18px_rgba(168,155,255,0.30))]">
+              <span className="text-accent [filter:drop-shadow(0_0_22px_rgba(59,130,246,0.45))]">
                 Not your busywork.
               </span>
             </motion.h1>

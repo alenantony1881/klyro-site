@@ -164,12 +164,12 @@ export function AgentChat() {
           <div className="relative">
           <div
             aria-hidden
-            className="pointer-events-none absolute -inset-1 rounded-[2rem] bg-[conic-gradient(from_180deg_at_50%_50%,rgba(132,204,22,0.35),rgba(168,85,247,0.35),rgba(132,204,22,0.35))] opacity-50 blur-xl"
+            className="pointer-events-none absolute -inset-1 rounded-[2rem] bg-[conic-gradient(from_180deg_at_50%_50%,rgba(34,211,238,0.35),rgba(59,130,246,0.45),rgba(34,211,238,0.35))] opacity-50 blur-xl"
           />
           <div className="relative overflow-hidden rounded-3xl border border-border bg-surface shadow-glow">
             {/* header */}
             <div className="flex items-center gap-3 border-b border-border px-5 py-4">
-              <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-accent to-[#a855f7]">
+              <span className="grid size-9 place-items-center rounded-full bg-gradient-to-br from-accent to-accent-light">
                 <Bot className="size-5 text-white" aria-hidden="true" />
               </span>
               <div className="flex-1">
@@ -232,7 +232,7 @@ export function AgentChat() {
                 type="submit"
                 disabled={!input.trim() || typing}
                 aria-label="Send message"
-                className="grid size-10 shrink-0 cursor-pointer place-items-center rounded-full bg-lime text-[#08080a] transition-colors duration-200 hover:bg-lime-dim disabled:cursor-not-allowed disabled:opacity-40"
+                className="grid size-10 shrink-0 cursor-pointer place-items-center rounded-full bg-accent text-white transition-colors duration-200 hover:bg-accent-light disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <ArrowUp className="size-5" aria-hidden="true" />
               </button>

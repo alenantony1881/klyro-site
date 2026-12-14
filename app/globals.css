@@ -11,46 +11,36 @@
 :root {
   /* Warmed and desaturated away from cold blue-black so text has something to
      sit against. --background-2 is the haze stop used by the body gradient. */
-  --background: #121114;
-  --background-2: #1a191e;
-  --foreground: #f4f3f6;
-  --surface: #1b1a21;
-  --surface-2: #232229;
-  --border: #2c2b34;
-  --border-strong: #3c3b47;
-  --muted: #a5a3ad;
-  --muted-2: #7f7d89;
-  --accent: #7c6cff;
-  --accent-light: #a89bff;
-  --accent-glow: rgba(124, 108, 255, 0.35);
-  --lime: #d6ff4e;
-  --lime-dim: #c7ef3c;
+  /* Midnight Slate: deep navy, electric blue accent, cyan highlights (--lime holds the cyan). */
+  --background: #0a0f1e;
+  --background-2: #111a33;
+  --foreground: #ffffff;
+  --surface: #0f1629;
+  --surface-2: #16203a;
+  --border: #1e2a47;
+  --border-strong: #2c3b60;
+  --muted: #b4bdd0;
+  --muted-2: #8590a8;
+  --accent: #3b82f6;
+  --accent-light: #60a5fa;
+  --accent-glow: rgba(59, 130, 246, 0.4);
+  --lime: #22d3ee;
+  --lime-dim: #06b6d4;
 
   /* Consumed by the canvas so it tracks the theme instead of hardcoding hexes.
      Desaturated toward lilac-white so the network reads as light rather than
      purple confetti. .theme-light deliberately does not redefine these — that is
      what keeps the network out of the light sections. */
-  --node-core: #d0cbdc;
-  --node-dim: #7d73a8;
-  --node-link: 168, 162, 190;
-  --node-pulse: 242, 240, 255;
+  --node-core: #22d3ee;
+  --node-dim: #3b82f6;
+  --node-link: 59, 130, 246;
+  --node-pulse: 34, 211, 238;
 }
 
+/* Former light sections now sit one step above midnight so the page stays dark. */
 .theme-light {
-  --background: #f6f7f9;
-  --background-2: #f6f7f9;
-  --foreground: #0f1015;
-  --surface: #ffffff;
-  --surface-2: #eef0f4;
-  --border: #e5e7ec;
-  --border-strong: #d3d6de;
-  --muted: #565963;
-  --muted-2: #696c76;
-  --accent: #5538d9;
-  --accent-light: #8b7cff;
-  --accent-glow: rgba(110, 91, 255, 0.35);
-  --lime: #d6ff4e;
-  --lime-dim: #c7ef3c;
+  --background: #0d1324;
+  --background-2: #0d1324;
 }
 
 * {

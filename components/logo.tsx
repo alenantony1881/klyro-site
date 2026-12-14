@@ -32,8 +32,8 @@ export function Logo({ className }: LogoProps) {
             y2="28"
             gradientUnits="userSpaceOnUse"
           >
-            <stop stopColor="#D6FF4E" />
-            <stop offset="1" stopColor="#9C8BFF" />
+            <stop stopColor="#22D3EE" />
+            <stop offset="1" stopColor="#3B82F6" />
           </linearGradient>
         </defs>
       </svg>
